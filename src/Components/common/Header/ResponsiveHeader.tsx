@@ -212,7 +212,7 @@ onClick={() => setActiveTab(item.name)}
 
     <div className="mt-3 pt-1">
        <a 
-        href="/kawsar-cv.pdf"
+        href="/Kawsar-Resume.pdf"
         download="Kawsar_Ahmed_CV.pdf"
         target="_blank"
         rel="noopener noreferrer">
