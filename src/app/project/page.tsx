@@ -138,15 +138,14 @@ export default function AllProjectsPage() {
                   className="group relative bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 hover:border-indigo-300 dark:hover:border-indigo-500/40 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="relative w-full aspect-[16/10] overflow-hidden bg-slate-900">
+                    <div className="relative w-full aspect-video overflow-hidden bg-slate-900">
                       <Image
                         src={project.image}
                         alt={project.title}
                         fill
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-fill transition-transform duration-700 ease-out group-hover:scale-105"
+                        className="object-cover object-top"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity" />
                     </div>
 
                     <div className="p-5">

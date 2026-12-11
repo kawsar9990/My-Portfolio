@@ -8,10 +8,10 @@ export const projectsDetailsData: Record<string, ProjectDetails> = {
   description:
     "KawsarShop is an end-to-end full-stack e-commerce web application featuring real-time inventory management, seamless checkout, and admin analytics.",
   images: [
-    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1790186055/Screenshot_2026-09-23_162955_jpyqt2.png",
-    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1790186055/Screenshot_2026-09-23_162901_ek3ocw.png",
-    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1790186125/Screenshot_2026-09-23_235444_w0hvp2.png",
-    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1790186124/Screenshot_2026-09-23_235508_edmwhy.png",
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796964200/a529f52d-0571-4e5b-b808-a7e6a1d195fd.png",
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796964143/04d6cb2b-e6bd-42de-8837-aed0ce5f7a00.png",
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796964296/39871fa8-2c63-4128-921b-b53a83512807.png",
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796964326/6d414f27-2d6a-4ec5-97d1-beddf49771a8.png",
   ],
   technologies: [
     "Next.js",
@@ -42,6 +42,46 @@ export const projectsDetailsData: Record<string, ProjectDetails> = {
   ],
   challengesAndSolutions:
     "Building KawsarShop involved tackling complex race conditions during high-volume product orders. This was resolved by implementing optimistic locking in MongoDB. Additionally, integrated multi-currency support and local Bangladeshi payment gateways to provide a frictionless payment experience.",
+},
+
+
+"toolify-multi-tool-saas": {
+  id: "toolify-saas",
+  title: "Toolify | Multi-Tool SaaS",
+  description:
+    "Toolify is an all-in-one multi-tool SaaS web platform developed by Kawsar, offering fast, browser-based utilities for productivity, file conversion, text processing, and developer workflows.",
+  images: [
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796963308/cbf70f81-2b7f-4117-865a-9a19c87a1f37.png",
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796963432/1ecfe1cf-840c-480b-9da9-75d8b9d3084a.png",
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796963480/dc8cbfac-6df8-4a39-b133-279744222831.png",
+    "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796963519/f861bfc7-471a-4051-803a-30ecdb65a9bd.png",
+  ],
+  technologies: [
+    "Next.js",
+    "Supabase",
+    "TypeScript",
+    "React",
+    "PNPM",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Shadcn UI",
+  ],
+  liveDemoLink: "https://toolify-saas.netlify.app",
+  ProjectRepo: "https://github.com/kawsar9990/toolify-saas",
+  overview:
+    "Toolify brings dozens of essential everyday utilities—such as image compressors, PDF converters, JSON formatters, QR generators, and AI text tools—into a single unified workspace. Designed with a privacy-first approach, heavy file and text operations run directly in the browser for instant results without server latency.",
+  keyFeatures: [
+    "25+ categorized utilities covering Developer Tools, Image/PDF Processing, Text & SEO, and Generators",
+    "Client-side processing with Web Workers for zero-latency execution and enhanced user privacy",
+    "Tiered SaaS subscription system (Free & Pro plans) with usage quota tracking",
+    "User authentication and session management via NextAuth and JWT",
+    "Personal user dashboard with tool history, saved presets, and favorite tools pinning",
+    "Dark/Light theme support with keyboard shortcuts (Command Palette) for rapid tool switching",
+    "Admin analytics panel to monitor tool popularity, active users, and API rate limits",
+    "Fully responsive, distraction-free UI built for seamless desktop and mobile workflows",
+  ],
+  challengesAndSolutions:
+    "Handling large client-side file conversions and image manipulations without freezing the browser UI was a primary challenge. This was solved by offloading heavy computation to background Web Workers and implementing chunked stream processing. Additionally, modularized the tool architecture with dynamic imports so initial page loads remain lightweight regardless of the total number of tools.",
 },
 
 
