@@ -10,8 +10,7 @@ export const projectsData: Project[] = [
     category: "full-stack",
     projectLink: "/project/kawsarshop-ecommerce-project",
   },
-
- {
+  {
     id: 2,
     title: "Toolify | Multi-Tool SaaS",
     description: "Toolify is an all-in-one multi-tool SaaS web platform developed by Kawsar, offering fast, browser-based utilities for productivity, file conversion, text processing, and developer workflows.",
@@ -20,8 +19,7 @@ export const projectsData: Project[] = [
     category: "full-stack",
     projectLink: "/project/toolify-multi-tool-saas",
   },
-  
-    {
+  {
     id: 3,
     title: "KMStreamX | Online IPTV Platfrom",
     description: "Watch live TV channels, sports events, and premium entertainment all in one place. KawsarStream+ delivers a seamless streaming experience with high-quality content anytime, anywhere.",
@@ -50,12 +48,12 @@ export const projectsData: Project[] = [
   },
   {
     id: 6,
-    title: "PassGen | Secure Password Generator Tool",
-    description: "A modern password generator that helps users create strong, secure, and customizable passwords instantly. Features include adjustable password length, character selection, and one-click copy functionality for enhanced security and convenience.",
-    image: "https://res.cloudinary.com/dkmzakgx2/image/upload/v1791691493/password-generator-v4-terminal_u4lv3r.png",
-    technologies: ["React", "Javascript", "Tailwind CSS"],
+    title: "RemoveX | Open Source Background Remover",
+    description: "RemoveX is a fast and modern image background removal tool that uses a dedicated package to remove backgrounds effortlessly, delivering clean results through a simple, smooth, and user-friendly experience.",
+    image: "https://res.cloudinary.com/dkmzakgx2/image/upload/v1794207750/removex-project-thumbnail_f4zxvs.png",
+    technologies: ["React", "Next.js", "Typescript", "Shadcn Ui", "Tailwind CSS"],
     category: "frontend",
-    projectLink: "/project/password-generator-project",
+    projectLink: "/project/removex-pro"
   },
   {
     id: 7,
@@ -75,13 +73,13 @@ export const projectsData: Project[] = [
     category: "frontend",
     projectLink: "/project/weatherx-app"
   },
-    {
+   {
     id: 9,
-    title: "RemoveX | Open Source Background Remover",
-    description: "RemoveX is a fast and modern image background removal tool that uses a dedicated package to remove backgrounds effortlessly, delivering clean results through a simple, smooth, and user-friendly experience.",
-    image: "https://res.cloudinary.com/dkmzakgx2/image/upload/v1794207750/removex-project-thumbnail_f4zxvs.png",
-    technologies: ["React", "Next.js", "Typescript", "Shadcn Ui", "Tailwind CSS"],
+    title: "PassGen | Secure Password Generator Tool",
+    description: "A modern password generator that helps users create strong, secure, and customizable passwords instantly. Features include adjustable password length, character selection, and one-click copy functionality for enhanced security and convenience.",
+    image: "https://res.cloudinary.com/dkmzakgx2/image/upload/v1791691493/password-generator-v4-terminal_u4lv3r.png",
+    technologies: ["React", "Javascript", "Tailwind CSS"],
     category: "frontend",
-    projectLink: "/project/removex-pro"
+    projectLink: "/project/password-generator-project",
   },
 ]
