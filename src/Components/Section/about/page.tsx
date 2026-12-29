@@ -38,21 +38,21 @@ export default function About() {
           <div className="md:col-span-7 lg:col-span-7 flex flex-col justify-between space-y-2 md:space-y-2.5 lg:space-y-4 text-left">
             <div>
               <h3 className="text-base sm:text-lg md:text-lg lg:text-3xl font-bold text-gray-900 dark:text-white leading-snug mb-1.5 md:mb-2">
-                Building Scalable Systems & <span className="text-indigo-600 dark:text-indigo-400">Elegant Code</span> to Solve Complex Challenges
+                Building Web Applications with <span className="text-indigo-600 dark:text-indigo-400">Clean Code</span> from UI to Database
               </h3>
 
               <p className="text-gray-600 dark:text-gray-300 text-[11px] sm:text-xs md:text-[11.5px] lg:text-base leading-snug md:leading-relaxed mb-1.5 md:mb-2">
-                I&apos;m <strong className="text-gray-900 dark:text-white font-semibold">Kawsar Ahmed</strong>, a dedicated{' '}
+                I&apos;m <strong className="text-gray-900 dark:text-white font-semibold">Kawsar Ahmed</strong>, a{' '}
                 <strong className="text-gray-900 dark:text-white font-semibold">Software Engineer</strong> and{' '}
-                <strong className="text-gray-900 dark:text-white font-semibold">Full-Stack Web Developer</strong> with a proven passion for engineering high-performance, search-optimized web applications that deliver exceptional user experiences and real value.
+                <strong className="text-gray-900 dark:text-white font-semibold">Full Stack Developer</strong>, and a Diploma student in Computer Science &amp; Technology at Tangail Polytechnic Institute.
               </p>
 
               <p className="text-gray-600 dark:text-gray-300 text-[11px] sm:text-xs md:text-[11.5px] lg:text-base leading-snug md:leading-relaxed mb-1.5 md:mb-2">
-                Backed by a deep understanding of core Software Engineering, Web Technologies, Networking, and Database Architecture, I turn complex technical challenges into clean, maintainable, and scalable production-ready software.
+                I build web applications using React.js, Next.js, TypeScript, Node.js, Express.js, Fastify and Socket.IO, with MongoDB, PostgreSQL, Redis and Supabase ecommerce sites, SaaS platforms, booking systems, dashboards and real-time features. My projects include GoKawsar, a travel booking platform, Toolify, a 50+ tool SaaS workspace, KawsarShop, a full-stack e-commerce site, and KMStreamX, a real-time streaming platform.
               </p>
 
               <p className="text-gray-600 dark:text-gray-300 text-[11px] sm:text-xs md:text-[11.5px] lg:text-base leading-snug md:leading-relaxed">
-                Currently, my domain focus centers around Advanced Algorithms, AI Integration, and Workflow Automation — building intelligent SaaS platforms designed for modern web demands.
+                I am looking for a Junior Full Stack Developer job or a paid internship, and I am open to work in Dhaka.
               </p>
             </div>
 
@@ -63,7 +63,7 @@ export default function About() {
               </div>
               <div className="p-2 md:p-2.5 lg:p-3 rounded-xl bg-white dark:bg-slate-800/60 border border-gray-200/60 dark:border-slate-700/60 shadow-sm">
                 <p className="text-[9px] sm:text-[10px] lg:text-xs text-gray-500 dark:text-gray-400 font-medium">Core Focus</p>
-                <p className="text-[8px] md:text-[11px] lg:text-sm font-bold text-gray-800 dark:text-gray-200 mt-0.5">Scalability & Clean Code</p>
+                <p className="text-[8px] md:text-[11px] lg:text-sm font-bold text-gray-800 dark:text-gray-200 mt-0.5">React, Next.js, Node.js & Real-Time Apps</p>
               </div>
             </div>
 
@@ -90,3 +90,4 @@ export default function About() {
     </section>
   );
 }
+

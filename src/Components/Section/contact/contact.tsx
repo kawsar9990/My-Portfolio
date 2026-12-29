@@ -119,7 +119,7 @@ export default function ContactSection() {
               <div className="space-y-2 text-xs">
                 <div className="flex items-center gap-2.5 text-slate-700 dark:text-slate-300">
                   <FaEnvelope className="shrink-0 text-indigo-600 dark:text-indigo-400" />
-                  <span className="truncate font-medium">kawsar158464@gmail.com</span>
+                  <span className="truncate font-medium">mdkawsar132500@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-slate-700 dark:text-slate-300">
                   <FaWhatsapp className="shrink-0 text-emerald-500" />

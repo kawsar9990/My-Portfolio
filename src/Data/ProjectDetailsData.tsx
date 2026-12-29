@@ -4,9 +4,9 @@ import { ProjectDetails } from "@/types/ProjectDetails";
 export const projectsDetailsData: Record<string, ProjectDetails> = {
 "kawsarshop-ecommerce-project": {
   id: "kawsar-shop",
-  title: "KawsarShop | Premium Shoping Platfrom",
+  title: "KawsarShop | Full-Stack E-Commerce Platform",
   description:
-    "KawsarShop is an end-to-end full-stack e-commerce web application featuring real-time inventory management, seamless checkout, and admin analytics.",
+    "KawsarShop is a full-stack e-commerce site with product categories, filtering, cart and secure REST APIs.",
   images: [
     "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796964200/a529f52d-0571-4e5b-b808-a7e6a1d195fd.png",
     "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796964143/04d6cb2b-e6bd-42de-8837-aed0ce5f7a00.png",
@@ -16,40 +16,37 @@ export const projectsDetailsData: Record<string, ProjectDetails> = {
   technologies: [
     "Next.js",
     "React",
-    "Node.js",
-    "MongoDB",
-    "Express",
-    "JWT",
-    "NextAuth",
-    "Complex API",
-    "Redux",
+    "JavaScript",
     "Tailwind CSS",
-    "Resend",
+    "Redux Toolkit",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Redis",
+    "JWT",
   ],
   liveDemoLink: "https://kawsarshop-ecommerce-web.netlify.app",
   ProjectRepo: "https://github.com/kawsar9990/kawsarshop-ecommerce-project",
   overview:
-    "KawsarShop provides a modern, fast, and secure online shopping experience. It incorporates high-performance database querying, real-time stock management, and local payment gateways along with international options.",
+    "KawsarShop is a full-stack e-commerce marketplace built with Next.js and JavaScript. Users can browse products by category, filter and search products, and manage their cart, with data served through secure REST APIs.",
   keyFeatures: [
-    "Full-featured e-commerce storefront with category filtering & instant search",
-    "User authentication using NextAuth, JWT, and Google OAuth",
-    "Integrated cart & wishlist state management with persistent storage",
-    "Seamless checkout with bKash, Nagad, Credit Card (Stripe), and Cash on Delivery (COD)",
-    "Automated order confirmation email and SMS gateway integration",
-    "Role-based access control (RBAC) for Admin and Customer dashboards",
-    "Interactive Admin Panel with real-time sales charts and inventory control",
-    "Fully responsive UI optimized for desktop, tablet, and mobile devices",
+    "Product categories with filtering and search",
+    "Cart management with Redux Toolkit state management",
+    "Secure REST APIs with Node.js and Express.js",
+    "Redis caching for faster product data",
+    "MongoDB database for products, users and orders",
+    "Fully responsive UI for desktop, tablet and mobile",
   ],
   challengesAndSolutions:
-    "Building KawsarShop involved tackling complex race conditions during high-volume product orders. This was resolved by implementing optimistic locking in MongoDB. Additionally, integrated multi-currency support and local Bangladeshi payment gateways to provide a frictionless payment experience.",
+    "Keeping product filtering and cart state fast and consistent was handled with Redux Toolkit on the front end and Redis caching on the back end, so product lists load quickly even with many items.",
 },
 
 
 "toolify-multi-tool-saas": {
   id: "toolify-saas",
-  title: "Toolify | Multi-Tool SaaS",
+  title: "Toolify | Multi-Tool SaaS Platform",
   description:
-    "Toolify is an all-in-one multi-tool SaaS web platform developed by Kawsar, offering fast, browser-based utilities for productivity, file conversion, text processing, and developer workflows.",
+    "Toolify is a multi-tool SaaS workspace with 50+ tools, including QR/barcode generators, calculator, typing test and PDF merge, with user accounts and saved tool history.",
   images: [
     "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796963308/cbf70f81-2b7f-4117-865a-9a19c87a1f37.png",
     "https://res.cloudinary.com/dkmzakgx2/image/upload/v1796963432/1ecfe1cf-840c-480b-9da9-75d8b9d3084a.png",
@@ -58,30 +55,25 @@ export const projectsDetailsData: Record<string, ProjectDetails> = {
   ],
   technologies: [
     "Next.js",
-    "Supabase",
-    "TypeScript",
     "React",
-    "PNPM",
     "Tailwind CSS",
-    "PostgreSQL",
     "Shadcn UI",
+    "Supabase",
   ],
   liveDemoLink: "https://toolify-saas.netlify.app",
   ProjectRepo: "https://github.com/kawsar9990/toolify-saas",
   overview:
-    "Toolify brings dozens of essential everyday utilities—such as image compressors, PDF converters, JSON formatters, QR generators, and AI text tools—into a single unified workspace. Designed with a privacy-first approach, heavy file and text operations run directly in the browser for instant results without server latency.",
+    "Toolify brings 50+ everyday tools — QR and barcode generators, calculator, typing test, PDF merge, background remover, password tools and more — into one workspace. Users can create an account and see their saved tool history.",
   keyFeatures: [
-    "25+ categorized utilities covering Developer Tools, Image/PDF Processing, Text & SEO, and Generators",
-    "Client-side processing with Web Workers for zero-latency execution and enhanced user privacy",
-    "Tiered SaaS subscription system (Free & Pro plans) with usage quota tracking",
-    "User authentication and session management via NextAuth and JWT",
-    "Personal user dashboard with tool history, saved presets, and favorite tools pinning",
-    "Dark/Light theme support with keyboard shortcuts (Command Palette) for rapid tool switching",
-    "Admin analytics panel to monitor tool popularity, active users, and API rate limits",
-    "Fully responsive, distraction-free UI built for seamless desktop and mobile workflows",
+    "50+ tools for productivity, file, text and developer tasks",
+    "QR/barcode generators, calculator, typing test and PDF merge",
+    "User authentication and database storage with Supabase",
+    "Saved tool history for logged-in users",
+    "Fast, browser-based tools with instant results",
+    "Fully responsive UI for desktop and mobile",
   ],
   challengesAndSolutions:
-    "Handling large client-side file conversions and image manipulations without freezing the browser UI was a primary challenge. This was solved by offloading heavy computation to background Web Workers and implementing chunked stream processing. Additionally, modularized the tool architecture with dynamic imports so initial page loads remain lightweight regardless of the total number of tools.",
+    "Keeping the workspace fast with 50+ tools was handled by loading each tool only when it is opened, so the first page load stays light no matter how many tools are added.",
 },
 
 
@@ -124,11 +116,11 @@ export const projectsDetailsData: Record<string, ProjectDetails> = {
 },
 
 
-"gokawsar-online-ticket-project" : {
+"gokawsar-online-ticket-project": {
   id: "gokawsar-ticket",
-  title: "GoKawsar | Online Ticket Booking Platfrom",
+  title: "GoKawsar | Online Travel Booking Platform",
   description:
-    "GoKawsar is a full-stack online ticketing platform for booking bus, train, launch, and event tickets with real-time seat selection and instant SMS ticketing.",
+    "GoKawsar is a travel booking platform for bus, hotel, holiday and event booking, with destination, date and guest search in English and Bangla (EN/BN).",
   images: [
     "https://res.cloudinary.com/dkmzakgx2/image/upload/v1791689717/17c8d321-a01a-4b7e-b70c-89b4ddec1a8d.png",
     "https://res.cloudinary.com/dkmzakgx2/image/upload/v1790187761/Screenshot_2026-09-23_171323_gnz1tb.png",
@@ -137,40 +129,35 @@ export const projectsDetailsData: Record<string, ProjectDetails> = {
   ],
   technologies: [
     "Next.js",
+    "TypeScript",
     "React",
+    "Tailwind CSS",
     "Node.js",
+    "Express.js",
     "MongoDB",
-    "Express",
     "PostgreSQL",
     "Redis",
-    "Socket.io",
     "JWT",
-    "NextAuth",
-    "Context API",
-    "Tailwind CSS",
   ],
   liveDemoLink: "https://gokawsar.netlify.app",
   ProjectRepo: "https://github.com/kawsar9990/kawsar-online-ticket-booking-frontend",
   overview:
-    "GoKawsar streamlines travel and event ticket purchasing in Bangladesh. Users can search routes, choose specific seats interactively, download digital PDF tickets, and receive instant booking verification via SMS.",
+    "GoKawsar is a travel booking platform for Bangladesh. Users can search bus, hotel, holiday and event bookings by destination, date and guests, in English or Bangla.",
   keyFeatures: [
-    "Interactive seat layout matrix with real-time seat selection & hold timers",
-    "Multi-mode search for Bus, Train, Launch, and Event ticket availability",
-    "Automated PDF ticket generation with QR code verification",
-    "Seamless payment integration with bKash, Nagad, Visa/Mastercard, and Rocket",
-    "Instant SMS gateway integration for booking confirmation & ticket details",
-    "User booking history, downloadable invoices, and ticket cancellation workflow",
-    "Admin dashboard for route management, schedule creation, and revenue analytics",
-    "Fully responsive dark & light theme UI optimized for mobile booking",
+    "Bus, hotel, holiday and event booking in one platform",
+    "Destination, date and guest search with EN/BN language options",
+    "Redis caching for fast search and schedule data",
+    "Secure user authentication with JWT",
+    "Fully responsive UI optimized for mobile booking",
   ],
   challengesAndSolutions:
-    "Preventing concurrent seat selection conflicts (two users picking the same seat simultaneously) was solved using Redis temporary seat locking and atomic updates in MongoDB. Integrated local SMS APIs to ensure fast PDF e-ticket distribution right after payment completion.",
+    "Search results for many routes, hotels and events had to stay fast, so frequently used schedule and destination data is cached with Redis instead of querying the database on every request.",
 },
 
 
-"kmstreamx-online-livestream-platfrom" : {
+"kmstreamx-online-livestream-Platform" : {
   id: "kawsar-livestream",
-  title: "KMStreamX | Online IPTV Platfrom",
+  title: "KMStreamX | Online IPTV Platform",
   description:
     "KMStreamX is a full-stack OTT streaming web application for watching live sports, cricket matches, news, and TV channels with adaptive HLS video playback.",
   images: [

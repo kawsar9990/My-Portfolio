@@ -117,7 +117,7 @@ I am a passionate Full Stack Web Developer focused on building modern web experi
 
 ## 📬 Contact
 
-📧 Email: kawsar158464@gmail.com
+📧 Email: mdkawsar132500@gmail.com
 
 💻 GitHub: https://github.com/kawsar9990
 

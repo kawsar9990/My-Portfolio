@@ -73,7 +73,7 @@ export default function Footer() {
               <a href="https://www.linkedin.com/in/kawsar-ahmed-2a466441b" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
                 <FaLinkedin className="h-3 w-3" />
               </a>
-              <a href="mailto:kawsar158464@gmail.com" className={socialBtnClass}>
+              <a href="mailto:mdkawsar132500@gmail.com" className={socialBtnClass}>
                 <FaEnvelope className="h-3 w-3" />
               </a>
             </div>
@@ -119,19 +119,19 @@ export default function Footer() {
               Get In Touch
             </h3>
             <div className="space-y-2">
-              <a href="mailto:kawsar158464@gmail.com" className="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+              <a href="mailto:mdkawsar132500@gmail.com" className="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
                 <FaEnvelope className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 flex-shrink-0" />
-                <span className="text-xs truncate">kawsar158464@gmail.com</span>
+                <span className="text-xs truncate">mdkawsar132500@gmail.com</span>
               </a>
 
-              <a href="tel:+8801611236444" className="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+              <a href="tel:+8801602084187" className="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
                 <FaPhoneAlt className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 flex-shrink-0" />
-                <span className="text-xs">+880 1611 236 444</span>
+                <span className="text-xs">+880 1602 084 187</span>
               </a>
 
               <div className="flex items-start gap-2 text-slate-600 dark:text-slate-300">
                 <FaMapMarkerAlt className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 mt-0.5 flex-shrink-0" />
-                <span className="text-xs leading-relaxed">Tangail, Dhaka, Bangladesh</span>
+                <span className="text-xs leading-relaxed">Tangail, Bangladesh</span>
               </div>
 
           
