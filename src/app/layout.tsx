@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Poppins } from "next/font/google";
-
 import { ThemeProvider } from "@/Components/Provider/ThemeProvider";
 import "../style/globals.css";
 import ClientLayout from "@/Components/layout/ClientLayout";
@@ -24,8 +23,6 @@ export const metadata: Metadata = {
 
  description:
   "Kawsar Ahmed is a Software Engineer focused on building modern, high-performance, and meaningful digital experiences with clean design and scalable technologies.",
-
-
 
 keywords: [
   "Kawsar Ahmed",
