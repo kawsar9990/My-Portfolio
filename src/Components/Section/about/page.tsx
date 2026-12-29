@@ -63,7 +63,7 @@ export default function About() {
               </div>
               <div className="p-2 md:p-2.5 lg:p-3 rounded-xl bg-white dark:bg-slate-800/60 border border-gray-200/60 dark:border-slate-700/60 shadow-sm">
                 <p className="text-[9px] sm:text-[10px] lg:text-xs text-gray-500 dark:text-gray-400 font-medium">Core Focus</p>
-                <p className="text-[8px] md:text-[11px] lg:text-sm font-bold text-gray-800 dark:text-gray-200 mt-0.5">React, Next.js, Node.js & Real-Time Apps</p>
+                <p className="text-[8px] md:text-[11px] lg:text-sm font-bold text-gray-800 dark:text-gray-200 mt-0.5">Next.js & Real-Time Apps</p>
               </div>
             </div>
 

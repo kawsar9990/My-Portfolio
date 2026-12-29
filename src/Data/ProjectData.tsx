@@ -3,7 +3,7 @@ import { Project } from "@/types/Project";
 export const projectsData: Project[] = [
   {
     id: 1,
-    title: "KawsarShop | Premium Shoping Platform",
+    title: "KawsarShop | Premium Shopping Platform",
     description: "KawsarShop is a full-stack e-commerce site with product categories, filtering, cart and secure REST APIs.",
     image: "https://res.cloudinary.com/dkmzakgx2/image/upload/v1791688547/kawsarshop-thumbnail_jgwswu.png",
     technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Redis"],
