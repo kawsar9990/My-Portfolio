@@ -1,31 +1,21 @@
-import React from 'react';
-import { Skill } from '../../../types/Skill';
+import type { Skill } from "../../../types/Skill"
 
 interface SkillCardProps {
-  skill: Skill;
+  skill: Skill
 }
 
-export const SkillCard: React.FC<SkillCardProps> = ({ skill }) => {
+export const SkillCard = ({ skill }: SkillCardProps) => {
   return (
-    <div 
-      className={`
-        group relative flex flex-col items-center justify-center
-        p-6 rounded-2xl transition-all duration-300 ease-out
-        cursor-pointer transform hover:-translate-y-1.5 shadow-sm hover:shadow-xl
-        border border-black/[0.05] dark:border-white/[0.08]
-        min-h-[140px]
-        ${skill.lightBg} ${skill.darkBg}
-      `}
+    <div
+      className={`group relative flex h-full min-h-[132px] flex-col items-center justify-center rounded-2xl border border-black/[0.05] p-5 shadow-sm transition-all duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-purple-500/10 sm:min-h-[148px] sm:p-6 lg:min-h-[160px] dark:border-white/[0.08] ${skill.lightBg} ${skill.darkBg}`}
     >
- 
-      <div className="w-10 h-10 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 mb-3">
+      <div className="mb-3 flex h-11 w-11 items-center justify-center transition-transform duration-300 group-hover:scale-110 sm:h-12 sm:w-12">
         {skill.customIcon}
       </div>
 
-     
-      <span className="font-semibold text-slate-800 dark:text-slate-100 text-sm sm:text-base text-center tracking-tight">
+      <span className="text-center text-[13px] font-semibold tracking-tight whitespace-nowrap text-slate-800 min-[400px]:text-sm sm:text-base dark:text-slate-100">
         {skill.name}
       </span>
     </div>
-  );
-};
+  )
+}

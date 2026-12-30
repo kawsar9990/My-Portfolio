@@ -103,7 +103,7 @@ Vercel : () => (
 
 export const SKILLS_DATA: Record<CategoryId, Skill[]> = {
   highlights: [
-    { id: 'js', name: 'JavaScript (ES6+)', customIcon: <TechIcons.JS />, lightBg: 'bg-amber-50 hover:bg-amber-100', darkBg: 'dark:bg-[#201D13] dark:hover:bg-[#29261B]' },
+    { id: 'js', name: 'JavaScript', customIcon: <TechIcons.JS />, lightBg: 'bg-amber-50 hover:bg-amber-100', darkBg: 'dark:bg-[#201D13] dark:hover:bg-[#29261B]' },
     { id: 'ts', name: 'TypeScript',  customIcon: <TechIcons.TS />, lightBg: 'bg-blue-50 hover:bg-blue-100', darkBg: 'dark:bg-[#121B2A] dark:hover:bg-[#182436]' },
     { id: 'react', name: 'React.js', customIcon: <TechIcons.React />, lightBg: 'bg-cyan-50 hover:bg-cyan-100', darkBg: 'dark:bg-[#0F2229] dark:hover:bg-[#142C35]' },
     { id: 'next', name: 'Next.js', customIcon: <TechIcons.Next />, lightBg: 'bg-slate-100 hover:bg-slate-200', darkBg: 'dark:bg-[#1C1F26] dark:hover:bg-[#252932]' },

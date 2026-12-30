@@ -1,4 +1,4 @@
-import { 
+import {
   FaWhatsapp,
   FaFacebookF,
   FaGithub,
@@ -7,7 +7,7 @@ import {
   FaLinkedin,
   FaEnvelope,
   FaAngleRight,
-  FaMapMarkerAlt
+  FaMapMarkerAlt,
 } from "react-icons/fa";
 import { RiFiverrFill } from "react-icons/ri";
 import { FaSquareUpwork } from "react-icons/fa6";
@@ -19,31 +19,26 @@ const footerLinks = {
     { title: "About", href: "#about" },
     { title: "My Services", href: "#services" },
     { title: "Projects", href: "#projects" },
-    { title: "Blog", href: "#blogs" },
+    { title: "Blog", href: "#blog" },
   ],
   services: [
-    { title: "Front End Developer"},
-    { title: "Back End Developer"},
-    { title: "MERN Stack Developer"},
-    { title: "Full Stack Developer"},
-    { title: "Problem Solving"},
-  ]
+    { title: "Front End Developer" },
+    { title: "Back End Developer" },
+    { title: "MERN Stack Developer" },
+    { title: "Full Stack Developer" },
+    { title: "Problem Solving" },
+  ],
 };
 
-
-
 export default function Footer() {
-  const socialBtnClass = 
+  const socialBtnClass =
     "w-8 h-8 cursor-pointer rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 border border-indigo-200/70 dark:border-indigo-800/50 hover:bg-gradient-to-r hover:from-indigo-600 hover:to-violet-600 hover:text-white dark:hover:text-white hover:border-transparent flex items-center justify-center transition-all duration-300 shadow-sm hover:scale-105";
-
 
   return (
     <footer className="w-full bg-slate-50 dark:bg-[#141C2B] text-slate-700 dark:text-slate-400 text-xs border-t border-slate-200 dark:border-slate-800/80 transition-colors duration-500 mt-auto font-sans relative overflow-hidden">
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 relative z-10">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-6 pb-6 border-b border-slate-200/80 dark:border-slate-800/80">      
+      <div className="container-site py-6 sm:py-8 relative z-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-6 lg:gap-8 pb-6 border-b border-slate-200/80 dark:border-slate-800/80">
           <div className="sm:col-span-2 md:col-span-4 space-y-3">
-            
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center bg-gradient-to-br from-indigo-600 to-violet-600 text-white rounded-xl text-lg font-bold shadow-md shadow-indigo-500/20">
                 K
@@ -57,36 +52,30 @@ export default function Footer() {
                 </p>
               </div>
             </div>
-            
             <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300 max-w-sm">
               Building scalable, high-performance web applications that transform ideas into powerful digital experiences and drive measurable business growth.
             </p>
-
-          
             <div className="flex flex-wrap items-center gap-2 pt-1">
-              <a href="https://wa.me/8801602084187" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+              <a href="https://wa.me/8801602084187" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className={socialBtnClass}>
                 <FaWhatsapp className="h-3.5 w-3.5" />
               </a>
-              <a href="https://www.facebook.com/profile.php?id=61595245975203" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+              <a href="https://www.facebook.com/profile.php?id=61595245975203" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className={socialBtnClass}>
                 <FaFacebookF className="h-3 w-3" />
               </a>
-              <a href="https://www.linkedin.com/in/kawsar-ahmed-2a466441b" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+              <a href="https://www.linkedin.com/in/kawsar-ahmed-2a466441b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={socialBtnClass}>
                 <FaLinkedin className="h-3 w-3" />
               </a>
-              <a href="mailto:mdkawsar132500@gmail.com" className={socialBtnClass}>
+              <a href="mailto:mdkawsar132500@gmail.com" aria-label="Email" className={socialBtnClass}>
                 <FaEnvelope className="h-3 w-3" />
               </a>
             </div>
           </div>
-     
 
           <div className="sm:col-span-1 md:col-span-2 space-y-2.5">
-            <h3 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-              Explore
-            </h3>
+            <h3 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">Explore</h3>
             <ul className="space-y-1.5">
-              {footerLinks.quickLinks.map((link, index) => (
-                <li key={index}>
+              {footerLinks.quickLinks.map((link) => (
+                <li key={link.title}>
                   <a href={link.href} className="text-xs text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 flex items-center gap-1.5 group">
                     <FaAngleRight className="text-[10px] text-indigo-500/70 group-hover:translate-x-0.5 transition-transform" />
                     {link.title}
@@ -96,14 +85,11 @@ export default function Footer() {
             </ul>
           </div>
 
-      
           <div className="sm:col-span-1 md:col-span-3 space-y-2.5">
-            <h3 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-              Services
-            </h3>
+            <h3 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">Services</h3>
             <ul className="space-y-1.5">
-              {footerLinks.services.map((link, index) => (
-                <li key={index}>
+              {footerLinks.services.map((link) => (
+                <li key={link.title}>
                   <div className="text-xs text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 flex items-center gap-1.5 group cursor-pointer">
                     <FaAngleRight className="text-[10px] text-indigo-500/70 group-hover:translate-x-0.5 transition-transform" />
                     {link.title}
@@ -113,62 +99,51 @@ export default function Footer() {
             </ul>
           </div>
 
-        
           <div className="sm:col-span-2 md:col-span-3 space-y-2.5">
-            <h3 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-              Get In Touch
-            </h3>
+            <h3 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider">Get In Touch</h3>
             <div className="space-y-2">
               <a href="mailto:mdkawsar132500@gmail.com" className="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
                 <FaEnvelope className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 flex-shrink-0" />
-                <span className="text-xs truncate">mdkawsar132500@gmail.com</span>
+                <span className="text-xs break-all">mdkawsar132500@gmail.com</span>
               </a>
-
               <a href="tel:+8801602084187" className="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
                 <FaPhoneAlt className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 flex-shrink-0" />
                 <span className="text-xs">+880 1602 084 187</span>
               </a>
-
               <div className="flex items-start gap-2 text-slate-600 dark:text-slate-300">
                 <FaMapMarkerAlt className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 mt-0.5 flex-shrink-0" />
                 <span className="text-xs leading-relaxed">Tangail, Bangladesh</span>
               </div>
-
-          
-
               <div className="flex flex-wrap gap-1.5 pt-1">
-                <a href="https://github.com/kawsar9990" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+                <a href="https://github.com/kawsar9990" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={socialBtnClass}>
                   <FaGithub className="h-3.5 w-3.5" />
                 </a>
-                <a href="https://instagram.com/tmr_kawsar_x" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+                <a href="https://instagram.com/tmr_kawsar_x" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className={socialBtnClass}>
                   <FaInstagram className="h-3.5 w-3.5" />
                 </a>
-                <a href="https://www.fiverr.com/kawsar_develope" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+                <a href="https://www.fiverr.com/kawsar_develope" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" className={socialBtnClass}>
                   <RiFiverrFill className="h-3.5 w-3.5" />
                 </a>
-                <a href="https://www.upwork.com/freelancers/~01ea366a2190fd74bd" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+                <a href="https://www.upwork.com/freelancers/~01ea366a2190fd74bd" target="_blank" rel="noopener noreferrer" aria-label="Upwork" className={socialBtnClass}>
                   <FaSquareUpwork className="h-3.5 w-3.5" />
                 </a>
-                <a href="https://www.freelancer.com.bd/u/kawsar9999" target="_blank" rel="noopener noreferrer" className={socialBtnClass}>
+                <a href="https://www.freelancer.com.bd/u/kawsar9999" target="_blank" rel="noopener noreferrer" aria-label="Freelancer" className={socialBtnClass}>
                   <SiFreelancer className="h-3.5 w-3.5" />
                 </a>
               </div>
             </div>
           </div>
-
         </div>
-        
 
-        <div className="pt-4 grid grid-cols-1 sm:grid-cols-12 gap-2 items-center text-[11px] text-slate-500 dark:text-slate-400">
-          <p className="sm:col-span-6 md:col-span-9 text-center sm:text-left">
+        <div className="pt-4 flex flex-col sm:flex-row gap-2 items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+          <p className="text-center sm:text-left">
             © {new Date().getFullYear()} Kawsar Ahmed. All Rights Reserved.
           </p>
-          <div className="sm:col-span-6 md:col-span-3 flex items-center justify-center sm:justify-start gap-1.5 font-medium">
+          <div className="flex items-center justify-center gap-1.5 font-medium">
             <span>Powered by</span>
             <span className="text-indigo-600 dark:text-indigo-400 font-semibold">Next.js & Tailwind CSS</span>
           </div>
         </div>
-
       </div>
     </footer>
   );

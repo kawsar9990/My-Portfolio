@@ -53,10 +53,8 @@ export const blogPostsData: BlogPost[] = [
 
 export default function BlogSection() {
   return (
-    <section className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-16 md:py-20 px-4 sm:px-6 lg:px-8 font-sans antialiased overflow-hidden">
-
-      <div className="max-w-6xl mx-auto relative z-10">
-
+    <section id="blog" className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-16 md:py-20 font-sans antialiased overflow-hidden">
+      <div className="container-site relative z-10">
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-12 md:mb-16">
           <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase bg-indigo-50 dark:bg-indigo-950/60 px-4 py-1.5 rounded-full mb-3 border border-indigo-200 dark:border-indigo-800">
             <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -64,68 +62,57 @@ export default function BlogSection() {
             </svg>
             Articles & Writings
           </span>
-
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-slate-900 dark:text-white">
             Engineering <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-500 dark:from-indigo-400 dark:to-violet-400">Insights</span> & Tutorials
           </h2>
-
           <div className="w-12 h-1 bg-gradient-to-r from-indigo-500 to-violet-500 rounded-full my-3.5" />
-
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-normal max-w-xl">
             Exploring modern web development, architecture, and practical coding guides.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
           {blogPostsData.map((post) => (
             <article
               key={post.id}
-              className="group relative bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 hover:border-indigo-300 dark:hover:border-indigo-500/40 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between"
+              className="group relative h-full bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 hover:border-indigo-300 dark:hover:border-indigo-500/40 hover:-translate-y-1.5 transition-all duration-300 flex flex-col"
             >
-              <div>
-
-                <div className="relative h-48 w-full overflow-hidden bg-slate-900">
-                  {post.imageUrl ? (
-                    <Image
-                      src={post.imageUrl}
-                      alt={post.title}
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
-                    />
-                  ) : (
-                    <div className="w-full h-full flex items-center justify-center text-slate-400 dark:text-slate-600 text-sm">
-                      No Image Provided
-                    </div>
-                  )}
-
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-80 group-hover:opacity-40 transition-opacity" />
-
-                  <div className="absolute top-3 left-3">
-                    <span className="inline-flex items-center gap-1.5 bg-slate-900/80 text-indigo-300 text-[10px] font-semibold uppercase tracking-wider px-3 py-1 rounded-md border border-indigo-500/30">
-                      <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse" />
-                      {post.category}
-                    </span>
+              <div className="relative h-48 lg:h-52 2xl:h-56 w-full overflow-hidden bg-slate-900 shrink-0">
+                {post.imageUrl ? (
+                  <Image
+                    src={post.imageUrl}
+                    alt={post.title}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center text-slate-400 dark:text-slate-600 text-sm">
+                    No Image Provided
                   </div>
+                )}
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-80 group-hover:opacity-40 transition-opacity" />
+                <div className="absolute top-3 left-3">
+                  <span className="inline-flex items-center gap-1.5 bg-slate-900/80 text-indigo-300 text-[10px] font-semibold uppercase tracking-wider px-3 py-1 rounded-md border border-indigo-500/30">
+                    <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse" />
+                    {post.category}
+                  </span>
                 </div>
+              </div>
 
-                <div className="p-5 flex flex-col flex-1">
-
-                  <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2.5">
-                    <Clock className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
-                    <span>{post.readTime}</span>
-                    <span className="w-1 h-1 rounded-full bg-slate-300 dark:bg-slate-700" />
-                    <span>{post.date}</span>
-                  </div>
-
-                  <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white line-clamp-2 leading-snug group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
-                    <Link href={post.slug}>{post.title}</Link>
-                  </h3>
-
-                  <p className="mt-2.5 text-slate-600 dark:text-slate-300 text-xs sm:text-sm line-clamp-3 leading-relaxed">
-                    {post.description}
-                  </p>
+              <div className="p-5 flex flex-col flex-1">
+                <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2.5">
+                  <Clock className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+                  <span>{post.readTime}</span>
+                  <span className="w-1 h-1 rounded-full bg-slate-300 dark:bg-slate-700" />
+                  <span>{post.date}</span>
                 </div>
+                <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white line-clamp-2 min-h-[2.75rem] sm:min-h-[3.25rem] leading-snug group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
+                  <Link href={post.slug}>{post.title}</Link>
+                </h3>
+                <p className="mt-2.5 text-slate-600 dark:text-slate-300 text-xs sm:text-sm line-clamp-3 leading-relaxed">
+                  {post.description}
+                </p>
               </div>
 
               <div className="px-5 pb-5 pt-0 mt-auto">
@@ -141,11 +128,9 @@ export default function BlogSection() {
                   </span>
                 </Link>
               </div>
-
             </article>
           ))}
         </div>
-
       </div>
     </section>
   );

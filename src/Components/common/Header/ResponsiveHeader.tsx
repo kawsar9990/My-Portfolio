@@ -50,7 +50,7 @@ return (
 }`}
     >
 
-<div className="mx-auto flex max-w-7xl items-center justify-between px-3 py-2.5 sm:px-6">
+<div className="container-site flex items-center justify-between py-2.5">
 <Link
   href="/"
   className="group flex shrink-0 items-center gap-2.5"
@@ -111,7 +111,6 @@ onClick={() => setActiveTab(item.name)}
 
 <div className="flex items-center gap-1.5 sm:gap-2">
 
-       
 <Button
   variant="outline"
   size="icon"
@@ -165,7 +164,7 @@ onClick={() => setActiveTab(item.name)}
       } backdrop-blur-md`}
     >
       <div
-        className={`mx-auto max-h-[calc(100vh-80px)] max-w-7xl overflow-y-auto rounded-2xl border p-3 shadow-xl ${
+        className={`mx-auto max-h-[calc(100vh-80px)] max-w-6xl overflow-y-auto rounded-2xl border p-3 shadow-xl ${
           isDarkMode
             ? "border-indigo-900/40 bg-slate-950"
             : "border-indigo-100 bg-white"

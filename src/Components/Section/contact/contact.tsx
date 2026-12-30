@@ -58,8 +58,7 @@ export default function ContactSection() {
 
   if (submitted) {
     return (
-      <section className="relative w-full py-16 md:py-20 px-4 flex flex-col items-center justify-center min-h-[350px] bg-slate-50 text-slate-900 dark:bg-[#141C2B] dark:text-white overflow-hidden">
-
+      <section id="contact" className="relative w-full py-16 md:py-20 px-4 flex flex-col items-center justify-center min-h-[350px] bg-slate-50 text-slate-900 dark:bg-[#141C2B] dark:text-white overflow-hidden">
         <div className="relative z-10 text-center p-8 bg-white/80 dark:bg-slate-900/70 rounded-2xl border border-indigo-200/80 dark:border-indigo-900/40 shadow-xl max-w-md w-full">
           <div className="inline-flex items-center justify-center gap-2 mb-3">
             <FaCheckSquare className="text-3xl text-emerald-500" />
@@ -70,8 +69,8 @@ export default function ContactSection() {
           <p className="text-sm text-slate-600 dark:text-slate-300">
             Thanks for reaching out. I&apos;ll get back to you soon.
           </p>
-
           <button
+            type="button"
             onClick={() => setSubmitted(false)}
             className="mt-6 text-indigo-600 dark:text-indigo-400 cursor-pointer underline text-xs font-semibold hover:text-violet-500 transition block mx-auto"
           >
@@ -92,10 +91,8 @@ export default function ContactSection() {
     "w-9 h-9 flex items-center justify-center rounded-xl transition-all duration-300 text-xs bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 border border-indigo-200/70 dark:border-indigo-800/50 hover:bg-gradient-to-r hover:from-indigo-600 hover:to-violet-600 hover:text-white hover:border-transparent hover:scale-105 shadow-sm";
 
   return (
-    <section className="relative w-full py-16 md:py-10 px-4 sm:px-6 lg:px-8 bg-slate-50 dark:bg-[#141C2B] font-sans antialiased overflow-hidden">
-
-      <div className="max-w-6xl mx-auto relative z-10">
-
+    <section id="contact" className="relative w-full py-16 md:py-20 bg-slate-50 dark:bg-[#141C2B] font-sans antialiased overflow-hidden">
+      <div className="container-site relative z-10">
         <div className="flex flex-col items-center text-center mb-10 md:mb-14">
           <span className="text-xs sm:text-sm font-semibold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase bg-indigo-50 dark:bg-indigo-950/60 px-4 py-1.5 rounded-full mb-3 border border-indigo-200 dark:border-indigo-800">
             Get In Touch
@@ -106,10 +103,9 @@ export default function ContactSection() {
           <div className="w-12 h-1 bg-gradient-to-r from-indigo-500 to-violet-500 rounded-full mt-3" />
         </div>
 
-        <div className="grid lg:grid-cols-[300px_1fr] gap-6">
-
-          <div className="space-y-4">
-            <div className={`p-5 ${cardBgClass}`}>
+        <div className="grid lg:grid-cols-[340px_1fr] gap-6 lg:gap-8 items-stretch">
+          <div className="flex h-full flex-col gap-4">
+            <div className={`flex flex-1 flex-col justify-center p-5 ${cardBgClass}`}>
               <h3 className="text-sm font-bold text-indigo-600 dark:text-indigo-400 mb-2 uppercase tracking-wide">
                 Quick Response
               </h3>
@@ -119,7 +115,7 @@ export default function ContactSection() {
               <div className="space-y-2 text-xs">
                 <div className="flex items-center gap-2.5 text-slate-700 dark:text-slate-300">
                   <FaEnvelope className="shrink-0 text-indigo-600 dark:text-indigo-400" />
-                  <span className="truncate font-medium">mdkawsar132500@gmail.com</span>
+                  <span className="break-all font-medium">mdkawsar132500@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-slate-700 dark:text-slate-300">
                   <FaWhatsapp className="shrink-0 text-emerald-500" />
@@ -128,7 +124,7 @@ export default function ContactSection() {
               </div>
             </div>
 
-            <div className={`p-5 ${cardBgClass}`}>
+            <div className={`flex flex-1 flex-col justify-center p-5 ${cardBgClass}`}>
               <h3 className="text-sm font-bold text-indigo-600 dark:text-indigo-400 mb-2 uppercase tracking-wide">
                 Availability
               </h3>
@@ -142,33 +138,18 @@ export default function ContactSection() {
               </div>
             </div>
 
-            <div className={`p-5 ${cardBgClass}`}>
+            <div className={`flex flex-1 flex-col justify-center p-5 ${cardBgClass}`}>
               <h3 className="text-sm font-bold text-indigo-600 dark:text-indigo-400 mb-3 uppercase tracking-wide">
                 Follow Me
               </h3>
               <div className="flex gap-2.5">
-                <a
-                  href="https://web.facebook.com/programming.kawsar"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={socialIconClass}
-                >
+                <a href="https://web.facebook.com/programming.kawsar" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className={socialIconClass}>
                   <FaFacebookF />
                 </a>
-                <a
-                  href="https://www.linkedin.com/in/kawsar-ahmed-2a466441b"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={socialIconClass}
-                >
+                <a href="https://www.linkedin.com/in/kawsar-ahmed-2a466441b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={socialIconClass}>
                   <FaLinkedinIn />
                 </a>
-                <a
-                  href="https://github.com/kawsar9990"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={socialIconClass}
-                >
+                <a href="https://github.com/kawsar9990" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={socialIconClass}>
                   <FaGithub />
                 </a>
               </div>
@@ -179,72 +160,29 @@ export default function ContactSection() {
             <form ref={formRef} onSubmit={handleSubmit} className="space-y-4">
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">
-                    Your Name
-                  </label>
-                  <input
-                    type="text"
-                    name="name"
-                    required
-                    placeholder="Enter your name"
-                    className={`h-10 ${inputClass}`}
-                  />
+                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Your Name</label>
+                  <input type="text" name="name" required autoComplete="name" placeholder="Enter your name" className={`h-10 ${inputClass}`} />
                 </div>
-
                 <div>
-                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">
-                    Email Address
-                  </label>
-                  <input
-                    type="email"
-                    name="email"
-                    required
-                    onKeyDown={handleEmailKeyDown}
-                    placeholder="Enter your email"
-                    className={`h-10 ${inputClass}`}
-                  />
+                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Email Address</label>
+                  <input type="email" name="email" required autoComplete="email" onKeyDown={handleEmailKeyDown} placeholder="Enter your email" className={`h-10 ${inputClass}`} />
                 </div>
               </div>
 
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">
-                    Phone Number
-                  </label>
-                  <input
-                    ref={phoneInputRef}
-                    type="tel"
-                    name="phone"
-                    placeholder="Enter your phone number"
-                    className={`h-10 ${inputClass}`}
-                  />
+                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Phone Number</label>
+                  <input ref={phoneInputRef} type="tel" name="phone" autoComplete="tel" placeholder="Enter your phone number" className={`h-10 ${inputClass}`} />
                 </div>
-
                 <div>
-                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">
-                    Subject
-                  </label>
-                  <input
-                    type="text"
-                    name="subject"
-                    required
-                    placeholder="What's this about?"
-                    className={`h-10 ${inputClass}`}
-                  />
+                  <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Subject</label>
+                  <input type="text" name="subject" required placeholder="What's this about?" className={`h-10 ${inputClass}`} />
                 </div>
               </div>
 
               <div>
-                <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">
-                  Message
-                </label>
-                <textarea
-                  name="message"
-                  required
-                  rows={5}
-                  placeholder="Write your message..."
-                  className={`py-3 ${inputClass}`}
-                />
+                <label className="block mb-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Message</label>
+                <textarea name="message" required rows={5} placeholder="Write your message..." className={`py-3 ${inputClass}`} />
               </div>
 
               <button
@@ -263,13 +201,10 @@ export default function ContactSection() {
               </button>
 
               {errorMessage && (
-                <p className="text-red-500 text-xs text-center mt-2 font-medium">
-                  {errorMessage}
-                </p>
+                <p className="text-red-500 text-xs text-center mt-2 font-medium">{errorMessage}</p>
               )}
             </form>
           </div>
-
         </div>
       </div>
     </section>

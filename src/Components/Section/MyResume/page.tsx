@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 interface ResumeItem {
   title: string;
@@ -9,51 +9,51 @@ interface ResumeItem {
 
 const experienceData: ResumeItem[] = [
   {
-    title: 'Frontend Developer',
-    organization: 'Self-Driven Learning & Projects',
-    period: '2023 - Present',
+    title: "Frontend Developer",
+    organization: "Self-Driven Learning & Projects",
+    period: "2023 - Present",
     description:
-      'Learned web development via Apna College, practicing and designing interactive college institute projects.',
+      "Learned web development via Apna College, practicing and designing interactive college institute projects.",
   },
   {
-    title: 'Full Stack Developer',
-    organization: 'Self-Driven Learning & Projects',
-    period: '2023 - Present',
+    title: "Full Stack Developer",
+    organization: "Self-Driven Learning & Projects",
+    period: "2023 - Present",
     description:
-      'Learned full-stack development via CodeWithHarry & Programming with Mosh, building real college institute projects.',
+      "Learned full-stack development via CodeWithHarry & Programming with Mosh, building real college institute projects.",
   },
 ];
 
 const educationData: ResumeItem[] = [
   {
-    title: 'Diploma in Computer Science & Technology',
-    organization: 'Tangail Govt. Polytechnic Institute (TPI)',
-    period: '2024 - Present',
+    title: "Diploma in Computer Science & Technology",
+    organization: "Tangail Govt. Polytechnic Institute",
+    period: "2024 - Present",
     description:
-      'Currently studying CST and serving as an active key member & Assistant Teacher at TPI Computer Club.',
+      "Currently studying CST and serving as an active key member & Assistant Teacher at TPI Computer Club.",
   },
   {
-    title: 'Secondary School Certificate (Science)',
-    organization: 'MBK High School',
-    period: '2018 - 2022',
+    title: "Secondary School Certificate (Science)",
+    organization: "MBK High School",
+    period: "2018 - 2022",
     description:
-      'Completed SSC in Science group while building strong foundational knowledge in basic-to-advanced computer skills.',
+      "Completed SSC in Science group while building strong foundational knowledge in basic-to-advanced computer skills.",
   },
 ];
 
 function ResumeCard({ item }: { item: ResumeItem }) {
   return (
-    <div className="group p-5 sm:p-6 bg-white/80 dark:bg-slate-900/70 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 shadow-sm flex flex-col justify-between">
+    <div className="group flex-1 p-5 sm:p-6 bg-white/80 dark:bg-slate-900/70 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 shadow-sm flex flex-col justify-between">
       <div className="space-y-3">
         <h4 className="text-[13px] sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
           {item.title}
         </h4>
 
         <div className="flex flex-wrap items-center gap-2 justify-between">
-          <span className="text-[10px] sm:text-[12px] font-semibold text-indigo-600 dark:text-indigo-400">
+          <span className="text-xs sm:text-sm font-semibold text-indigo-600 dark:text-indigo-400">
             {item.organization}
           </span>
-          <span className="text-[7px] sm:text-[10px] font-semibold px-2.5 py-0.5 rounded-md bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/50">
+          <span className="text-[10px] sm:text-xs font-semibold px-2.5 py-1 rounded-md bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/50 whitespace-nowrap">
             {item.period}
           </span>
         </div>
@@ -68,15 +68,14 @@ function ResumeCard({ item }: { item: ResumeItem }) {
 
 export default function ResumeSection() {
   return (
-    <section className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-10 md:py-14 px-4 sm:px-6 lg:px-8 text-slate-800 dark:text-slate-100 font-sans antialiased overflow-hidden">
-      <div className="max-w-6xl mx-auto relative z-10">
-      
+    <section id="resume" className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-10 md:py-14 text-slate-800 dark:text-slate-100 font-sans antialiased overflow-hidden">
+      <div className="container-site relative z-10">
         <div className="flex flex-col items-center text-center mb-10 md:mb-14">
           <span className="text-xs sm:text-sm font-semibold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase bg-indigo-50 dark:bg-indigo-950/60 px-4 py-1.5 rounded-full mb-3 border border-indigo-200 dark:border-indigo-800">
             Qualification & History
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-gray-900 dark:text-white">
-            My{' '}
+            My{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-500 dark:from-indigo-400 dark:to-violet-400">
               Resume
             </span>
@@ -84,10 +83,8 @@ export default function ResumeSection() {
           <div className="w-12 h-1 bg-gradient-to-r from-indigo-500 to-violet-500 rounded-full mt-3" />
         </div>
 
-    
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 items-start">
-       
-          <div className="space-y-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+          <div className="flex flex-col gap-6">
             <div className="flex items-center gap-3">
               <span className="text-indigo-600 dark:text-indigo-400">
                 <svg
@@ -111,15 +108,14 @@ export default function ResumeSection() {
               </h3>
             </div>
 
-            <div className="flex flex-col gap-6">
+            <div className="flex flex-1 flex-col gap-6">
               {experienceData.map((item, index) => (
                 <ResumeCard key={index} item={item} />
               ))}
             </div>
           </div>
 
-
-          <div className="space-y-6">
+          <div className="flex flex-col gap-6">
             <div className="flex items-center gap-3">
               <span className="text-indigo-600 dark:text-indigo-400">
                 <svg
@@ -149,7 +145,7 @@ export default function ResumeSection() {
               </h3>
             </div>
 
-            <div className="flex flex-col gap-6">
+            <div className="flex flex-1 flex-col gap-6">
               {educationData.map((item, index) => (
                 <ResumeCard key={index} item={item} />
               ))}

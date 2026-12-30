@@ -3,18 +3,16 @@
 import Dekstop from "./DekstopHeader"
 import ResponsiveHeader from "./ResponsiveHeader"
 
-export default function Header(){
-return(
-<div className="">
+export default function Header() {
+  return (
+    <>
+      <div className="hidden lg:block">
+        <Dekstop />
+      </div>
 
-<div className="hidden lg:hidden xl:block">
-    <Dekstop />
-</div>
-
-<div className="xl:hidden block">
-    <ResponsiveHeader />
-</div>
-
-</div>
-)
+      <div className="lg:hidden">
+        <ResponsiveHeader />
+      </div>
+    </>
+  )
 }

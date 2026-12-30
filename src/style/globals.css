@@ -224,3 +224,41 @@ html {
     font-family: var(--font-poppins);
   }
 }
+
+@layer components {
+  .container-site {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 72rem;
+    padding-inline: 1rem;
+  }
+
+  @media (min-width: 40rem) {
+    .container-site { padding-inline: 1.5rem; }
+  }
+
+  @media (min-width: 64rem) {
+    .container-site { padding-inline: 2rem; }
+  }
+
+  @media (min-width: 80rem) {
+    .container-site { max-width: 80rem; }
+  }
+
+  @media (min-width: 90rem) {
+    .container-site { max-width: 85rem; }
+  }
+
+  @media (min-width: 96rem) {
+  .container-site { max-width: 100rem; }
+}
+
+@media (min-width: 137.5rem) {
+  .container-site { max-width: 110rem; }
+}
+}
+
+html,
+body {
+  overflow-x: clip;
+}
