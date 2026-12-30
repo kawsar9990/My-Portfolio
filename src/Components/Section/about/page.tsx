@@ -4,11 +4,36 @@ import Image from 'next/image';
 
 export default function About() {
   return (
-    <section className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-12 md:py-16 lg:py-20 text-gray-800 dark:text-gray-100 antialiased font-sans overflow-hidden transition-colors duration-500">
+    <>
+      <style>{`
+        .about-wrap {
+          max-width: 1400px;
+          margin-left: auto;
+          margin-right: auto;
+        }
+        @media (min-width: 1600px) {
+          .about-wrap { max-width: 1500px; }
+        }
+        @media (min-width: 2000px) {
+          .about-wrap { max-width: 1600px; }
+        }
+        @media (min-width: 768px) {
+          .about-photo {
+            max-width: 470px;
+            margin-left: auto;
+            margin-right: auto;
+          }
+          .about-photo-box {
+            aspect-ratio: 4 / 5;
+            height: auto;
+          }
+        }
+      `}</style>
+    <section className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-12 md:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 text-gray-800 dark:text-gray-100 antialiased font-sans overflow-hidden transition-colors duration-500">
 
       <div className="pointer-events-none absolute top-0 left-0 right-0 h-16 bg-gradient-to-b from-slate-50/80 to-transparent dark:from-[#0f1624]/70 dark:to-transparent" />
 
-      <div className="container-site relative z-10">
+      <div className="about-wrap relative z-10">
         <div className="flex flex-col items-center text-center mb-8 md:mb-10 lg:mb-14">
           <span className="text-[11px] sm:text-xs lg:text-sm font-semibold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase bg-indigo-50 dark:bg-indigo-950/60 px-3.5 py-1 md:py-1.5 rounded-full mb-2.5 border border-indigo-200 dark:border-indigo-800">
             Get To Know Me
@@ -19,11 +44,10 @@ export default function About() {
           <div className="w-12 lg:w-16 h-1 bg-[#9333ea] rounded-full mt-3 lg:mt-4" />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-5 lg:gap-16 xl:gap-20 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-5 lg:gap-16 items-stretch">
           <div className="md:col-span-5 lg:col-span-5 flex flex-col justify-center h-full">
-            <div className="relative w-full h-full lg:h-auto max-w-[320px] sm:max-w-[380px] md:max-w-none lg:max-w-[470px] mx-auto flex flex-col">
-              <div className="pointer-events-none absolute -right-3 -bottom-3 h-full w-full rounded-2xl border-2 border-purple-500/25 md:-right-4 md:-bottom-4" />
-              <div className="relative w-full h-full min-h-[350px] md:min-h-[380px] lg:min-h-[420px] aspect-[4/5] md:aspect-auto lg:aspect-[4/5] lg:h-auto lg:flex-none rounded-2xl overflow-hidden bg-white dark:bg-slate-900 shadow-lg border border-gray-200/80 dark:border-slate-800 flex-1">
+            <div className="about-photo relative w-full h-full max-w-[320px] sm:max-w-[380px] md:max-w-none mx-auto flex flex-col">
+              <div className="about-photo-box relative w-full h-full min-h-[350px] md:min-h-[380px] lg:min-h-[420px] aspect-[4/5] md:aspect-auto rounded-2xl overflow-hidden bg-white dark:bg-slate-900 shadow-lg border border-gray-200/80 dark:border-slate-800 flex-1">
                 <Image
                   src="https://res.cloudinary.com/dkmzakgx2/image/upload/v1791688271/28491541824_rgb5ve.jpg"
                   alt="Kawsar Ahmed - Software Engineer"
@@ -33,14 +57,6 @@ export default function About() {
                   className="object-cover object-top"
                 />
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slate-950/55 to-transparent" />
-                <div className="absolute bottom-4 left-4 rounded-xl border border-white/25 bg-slate-950/45 px-3.5 py-2 backdrop-blur-md">
-                  <p className="text-xs font-bold text-white sm:text-sm">
-                    Kawsar Ahmed
-                  </p>
-                  <p className="text-[11px] text-slate-200 sm:text-xs">
-                    Software Engineer
-                  </p>
-                </div>
               </div>
             </div>
           </div>
@@ -63,6 +79,10 @@ export default function About() {
 
               <p className="text-gray-600 dark:text-gray-300 text-[11px] sm:text-xs md:text-[11.5px] lg:text-base leading-snug md:leading-relaxed">
                 I am looking for a Junior Full Stack Developer job or a paid internship, and I am open to work in Dhaka.
+              </p>
+
+              <p className="text-gray-600 dark:text-gray-300 text-[11px] sm:text-xs md:text-[11.5px] lg:text-base leading-snug md:leading-relaxed mt-1.5 md:mt-2">
+                Currently I am deepening my skills in system design, DevOps and AI-powered features, and I enjoy turning real problems into clean, scalable products that people actually love to use.
               </p>
             </div>
 
@@ -98,5 +118,6 @@ export default function About() {
         </div>
       </div>
     </section>
+    </>
   );
 }

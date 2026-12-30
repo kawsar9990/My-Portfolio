@@ -17,7 +17,7 @@ export default function ProjectsSection() {
   ).slice(0, 6);
 
   return (
-    <section id="projects" className="relative w-full py-16 md:py-20 bg-slate-50 dark:bg-[#141C2B] font-sans antialiased overflow-hidden transition-colors duration-500">
+    <section id="projects" className="relative w-full py-14 md:py-16 bg-slate-50 dark:bg-[#141C2B] font-sans antialiased overflow-hidden transition-colors duration-500">
       <div className="container-site relative z-10">
         <div className="flex flex-col items-center text-center mb-8 md:mb-8">
           <span className="text-xs sm:text-sm font-semibold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase bg-indigo-50 dark:bg-indigo-950/60 px-4 py-1.5 rounded-full mb-3 border border-indigo-200 dark:border-indigo-800">
@@ -57,7 +57,7 @@ export default function ProjectsSection() {
                     {project.description}
                   </p>
 
-                  <div className="flex flex-wrap gap-1.5 mb-2">
+                  <div className="flex flex-wrap content-start gap-1.5 mb-2 mt-auto min-h-[3.75rem]">
                     {project.technologies.slice(0, 6).map((tech, index) => (
                       <span
                         key={index}

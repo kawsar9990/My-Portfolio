@@ -8,12 +8,13 @@ import type { CategoryId } from "../../../types/Skill"
 
 export default function TechnicalExpertise() {
   const [activeTab, setActiveTab] = useState<CategoryId>("highlights")
+
   const activeSkills = SKILLS_DATA[activeTab] || []
 
   return (
     <section
       id="skills"
-      className="relative w-full scroll-mt-24 overflow-hidden bg-slate-50 py-16 font-sans antialiased transition-colors duration-500 sm:py-20 lg:py-24 2xl:py-28 dark:bg-[#141C2B]"
+      className="relative w-full scroll-mt-24 overflow-hidden bg-slate-50 py-16 font-sans antialiased transition-colors duration-500 sm:py-16 lg:py-16 dark:bg-[#141C2B]"
     >
       <div className="pointer-events-none absolute top-1/3 -right-32 h-72 w-72 rounded-full bg-indigo-500/10 blur-[100px] dark:bg-indigo-500/5" />
 

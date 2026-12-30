@@ -117,7 +117,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative flex w-full scroll-mt-24 items-center justify-center overflow-hidden bg-slate-50 pt-24 pb-16 text-slate-900 transition-colors duration-500 md:pt-28 md:pb-20 lg:pb-24 dark:bg-slate-950 dark:text-slate-100"
+      className="relative flex w-full scroll-mt-24 items-center justify-center overflow-hidden bg-slate-50 pt-24 pb-16 text-slate-900 transition-colors duration-500 md:pt-28 md:pb-16 lg:pb-16 dark:bg-slate-950 dark:text-slate-100"
     >
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:linear-gradient(to_bottom,white_60%,transparent_100%)]" />
       <div className="pointer-events-none absolute top-1/3 left-1/2 h-[400px] w-[400px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-purple-600/15 blur-[120px] md:h-[500px] md:w-[500px] dark:bg-purple-500/10" />
@@ -252,14 +252,14 @@ export default function HeroSection() {
             </pre>
           </div>
 
-          <div className="flex w-full max-w-xs flex-wrap items-stretch justify-center gap-2 sm:max-w-sm md:gap-2.5 2xl:max-w-md">
+          <div className="flex w-full max-w-xs flex-wrap items-stretch justify-center gap-2 sm:max-w-sm 2xl:max-w-md">
             {techStackList.map((tech) => (
               <div
                 key={tech.id}
-                className="group flex grow basis-[45%] cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200/80 bg-white/70 px-2 py-1.5 text-[11px] font-semibold whitespace-nowrap text-slate-700 transition-all duration-300 hover:-translate-y-1 hover:border-purple-300 hover:bg-white hover:text-purple-900 hover:shadow-md hover:shadow-purple-500/10 sm:basis-[30%] md:py-2 md:text-xs dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300 dark:hover:border-purple-500/50 dark:hover:bg-slate-900/90 dark:hover:text-white dark:hover:shadow-purple-500/10"
+                className="group flex basis-[calc(50%-0.25rem)] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-slate-200/80 bg-white/70 px-1.5 py-1.5 text-[11px] font-semibold whitespace-nowrap text-slate-700 transition-all duration-300 hover:-translate-y-1 hover:border-purple-300 hover:bg-white hover:text-purple-900 hover:shadow-md hover:shadow-purple-500/10 sm:basis-[calc(33.333%-0.45rem)] md:py-2 lg:gap-2 lg:px-2 lg:text-xs dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300 dark:hover:border-purple-500/50 dark:hover:bg-slate-900/90 dark:hover:text-white dark:hover:shadow-purple-500/10"
               >
                 <span
-                  className={`flex h-6 w-6 shrink-0 items-center justify-center md:h-7 md:w-7 ${tech.colorText}`}
+                  className={`flex h-5 w-5 shrink-0 items-center justify-center md:h-6 md:w-6 lg:h-7 lg:w-7 ${tech.colorText}`}
                 >
                   <span className="origin-center scale-75">{tech.svg}</span>
                 </span>

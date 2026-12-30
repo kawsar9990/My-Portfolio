@@ -27,7 +27,7 @@ const experienceData: ResumeItem[] = [
 const educationData: ResumeItem[] = [
   {
     title: "Diploma in Computer Science & Technology",
-    organization: "Tangail Govt. Polytechnic Institute",
+    organization: "Tangail Govt. Polytechnic Institute (TPI)",
     period: "2024 - Present",
     description:
       "Currently studying CST and serving as an active key member & Assistant Teacher at TPI Computer Club.",
@@ -43,22 +43,21 @@ const educationData: ResumeItem[] = [
 
 function ResumeCard({ item }: { item: ResumeItem }) {
   return (
-    <div className="group flex-1 p-5 sm:p-6 bg-white/80 dark:bg-slate-900/70 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 shadow-sm flex flex-col justify-between">
-      <div className="space-y-3">
-        <h4 className="text-[13px] sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
-          {item.title}
-        </h4>
-
-        <div className="flex flex-wrap items-center gap-2 justify-between">
-          <span className="text-xs sm:text-sm font-semibold text-indigo-600 dark:text-indigo-400">
-            {item.organization}
-          </span>
-          <span className="text-[10px] sm:text-xs font-semibold px-2.5 py-1 rounded-md bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/50 whitespace-nowrap">
+    <div className="group relative h-full overflow-hidden rounded-2xl border border-slate-200/80 bg-white/90 p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/10 dark:border-slate-800/80 dark:bg-slate-900/70 sm:p-6">
+      <div className="absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b from-indigo-500 to-violet-500" />
+      <div className="flex h-full flex-col pl-2">
+        <div className="flex items-start justify-between gap-3">
+          <h4 className="min-h-[2.5em] text-[13px] font-bold leading-snug text-slate-900 dark:text-white sm:text-lg lg:text-xl">
+            {item.title}
+          </h4>
+          <span className="shrink-0 whitespace-nowrap rounded-full border border-indigo-200/70 bg-indigo-50 px-2.5 py-1 text-[7px] font-semibold text-indigo-700 dark:border-indigo-800/50 dark:bg-indigo-950/60 dark:text-indigo-300 sm:text-[10px] lg:text-xs">
             {item.period}
           </span>
         </div>
-
-        <p className="text-slate-600 dark:text-slate-300 text-xs sm:text-sm leading-relaxed pt-1">
+        <p className="mt-1 text-[10px] font-semibold text-indigo-600 dark:text-indigo-400 sm:text-[12px] lg:text-sm">
+          {item.organization}
+        </p>
+        <p className="flex-1 pt-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300 sm:text-sm lg:text-base">
           {item.description}
         </p>
       </div>
@@ -68,8 +67,22 @@ function ResumeCard({ item }: { item: ResumeItem }) {
 
 export default function ResumeSection() {
   return (
-    <section id="resume" className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-10 md:py-14 text-slate-800 dark:text-slate-100 font-sans antialiased overflow-hidden">
-      <div className="container-site relative z-10">
+    <>
+      <style>{`
+        .resume-wrap {
+          max-width: 1400px;
+          margin-left: auto;
+          margin-right: auto;
+        }
+        @media (min-width: 1600px) {
+          .resume-wrap { max-width: 1500px; }
+        }
+        @media (min-width: 2000px) {
+          .resume-wrap { max-width: 1600px; }
+        }
+      `}</style>
+    <section id="resume" className="relative w-full bg-slate-50 dark:bg-[#141C2B] py-10 md:py-14 px-4 sm:px-6 lg:px-8 text-slate-800 dark:text-slate-100 font-sans antialiased overflow-hidden">
+      <div className="resume-wrap relative z-10">
         <div className="flex flex-col items-center text-center mb-10 md:mb-14">
           <span className="text-xs sm:text-sm font-semibold tracking-widest text-indigo-600 dark:text-indigo-400 uppercase bg-indigo-50 dark:bg-indigo-950/60 px-4 py-1.5 rounded-full mb-3 border border-indigo-200 dark:border-indigo-800">
             Qualification & History
@@ -83,7 +96,7 @@ export default function ResumeSection() {
           <div className="w-12 h-1 bg-gradient-to-r from-indigo-500 to-violet-500 rounded-full mt-3" />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 xl:gap-20 items-stretch">
           <div className="flex flex-col gap-6">
             <div className="flex items-center gap-3">
               <span className="text-indigo-600 dark:text-indigo-400">
@@ -108,7 +121,7 @@ export default function ResumeSection() {
               </h3>
             </div>
 
-            <div className="flex flex-1 flex-col gap-6">
+            <div className="grid flex-1 grid-rows-2 gap-6">
               {experienceData.map((item, index) => (
                 <ResumeCard key={index} item={item} />
               ))}
@@ -145,7 +158,7 @@ export default function ResumeSection() {
               </h3>
             </div>
 
-            <div className="flex flex-1 flex-col gap-6">
+            <div className="grid flex-1 grid-rows-2 gap-6">
               {educationData.map((item, index) => (
                 <ResumeCard key={index} item={item} />
               ))}
@@ -154,5 +167,6 @@ export default function ResumeSection() {
         </div>
       </div>
     </section>
+    </>
   );
 }

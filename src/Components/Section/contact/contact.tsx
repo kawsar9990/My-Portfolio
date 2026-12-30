@@ -104,7 +104,7 @@ export default function ContactSection() {
         </div>
 
         <div className="grid lg:grid-cols-[340px_1fr] gap-6 lg:gap-8 items-stretch">
-          <div className="flex h-full flex-col gap-4">
+          <div className="flex h-full flex-col gap-4 self-stretch">
             <div className={`flex flex-1 flex-col justify-center p-5 ${cardBgClass}`}>
               <h3 className="text-sm font-bold text-indigo-600 dark:text-indigo-400 mb-2 uppercase tracking-wide">
                 Quick Response

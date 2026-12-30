@@ -15,11 +15,11 @@ import { SiFreelancer } from "react-icons/si";
 
 const footerLinks = {
   quickLinks: [
-    { title: "Home", href: "#home" },
-    { title: "About", href: "#about" },
-    { title: "My Services", href: "#services" },
-    { title: "Projects", href: "#projects" },
-    { title: "Blog", href: "#blog" },
+    { title: "Home", href: "/#home" },
+    { title: "About", href: "/#about" },
+    { title: "My Services", href: "/#services" },
+    { title: "Projects", href: "/#projects" },
+    { title: "Blog", href: "/#blog" },
   ],
   services: [
     { title: "Front End Developer" },
